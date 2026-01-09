@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIT Nagpur - Student Information Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <div class="logo">SIT</div>
+        <div>
+          <h1>SIT Nagpur</h1>
+          <p class="subtitle">Student Information Portal</p>
+        </div>
+      </div>
+      <p>A human communication network is available and is accessible.</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#" onclick="showAlert()">Home</a></li>
+        <li><a href="#database">Student Database</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <section class="welcome-section">
+        <h2>Welcome to Computer Science Department</h2>
+        <p>53 Years Of Symbolic Legacy That Shapes Tomorrow's Innovation</p>
+        <button class="btn" onclick="showAlert()">
+          Click for Welcome Message
+        </button>
+      </section>
+
+      <section id="database" class="student-database">
+        <h2>Student Database</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ROLL NO</th>
+              <th>NAME</th>
+              <th>DEPARTMENT</th>
+              <th>YEAR</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SIT003</td>
+              <td>Subhash Bihayar</td>
+              <td>Computer Science</td>
+              <td>3rd Year</td>
+            </tr>
+            <tr>
+              <td>SIT005</td>
+              <td>Abryu Javanpai</td>
+              <td>Computer Science</td>
+              <td>3rd Year</td>
+            </tr>
+            <tr>
+              <td>SIT007</td>
+              <td>Abryu Blencke</td>
+              <td>Computer Science</td>
+              <td>3rd Year</td>
+            </tr>
+            <tr>
+              <td>SIT009</td>
+              <td>Madhuan Haaretkar</td>
+              <td>Computer Science</td>
+              <td>3rd Year</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <footer>
+      <p>© 2023 SIT Nagpur - Computer Science Department</p>
+      <p>Email: contact@studentmanipulation.edu.in</p>
+    </footer>
+
+    <script>
+      function showAlert() {
+        alert("Welcome to SIT Nagpur");
+      }
+
+      window.onload = function () {
+        showAlert();
+        console.log(
+          "Welcome to SIT Nagpur - This message is displayed in console"
+        );
+      };
+    </script>
+  </body>
+</html>

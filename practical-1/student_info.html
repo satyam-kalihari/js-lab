@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Table with Portfolios</title>
+    <style>
+      /* Your existing CSS for the table */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+      .header {
+        background-color: #007bff;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+      }
+      .header h1 {
+        margin: 0;
+      }
+      .navbar {
+        background-color: #0056b3;
+        overflow: hidden;
+        text-align: center;
+      }
+      .navbar a {
+        display: inline-block;
+        color: white;
+        text-align: center;
+        padding: 14px 20px;
+        text-decoration: none;
+      }
+      .navbar a:hover {
+        background-color: #004080;
+      }
+      .table-container {
+        padding: 20px;
+        text-align: center;
+      }
+      table {
+        width: 80%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        background-color: white;
+      }
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+      }
+      th {
+        background-color: #007bff;
+        color: white;
+      }
+      tr:nth-child(even) {
+        background-color: #f2f2f2;
+      }
+      tr:hover {
+        background-color: #e2e2e2;
+      }
+      .portfolio-link {
+        color: #007bff;
+        text-decoration: none;
+      }
+      .portfolio-link:hover {
+        text-decoration: underline;
+      }
+      .search-container {
+        margin-bottom: 20px;
+      }
+      .search-container input[type="text"] {
+        padding: 8px;
+        width: 300px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Student Portfolio Table</h1>
+    </div>
+    <div class="navbar">
+      <a href="college_website.html">Home</a>
+      <a href="student_info.html">Student Info</a>
+    </div>
+
+    <div class="table-container">
+      <div class="search-container">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for names or departments..."
+        />
+      </div>
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Department</th>
+            <th>Portfolio Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Riya Sharma</td>
+            <td>CS101</td>
+            <td>Computer Science</td>
+            <td><a href="#" class="portfolio-link">View Portfolio</a></td>
+          </tr>
+          <tr>
+            <td>Arjun Mehta</td>
+            <td>CS102</td>
+            <td>Information Technology</td>
+            <td><a href="#" class="portfolio-link">View Portfolio</a></td>
+          </tr>
+          <tr>
+            <td>Sneha Verma</td>
+            <td>CS103</td>
+            <td>Artificial Intelligence</td>
+            <td><a href="#" class="portfolio-link">View Portfolio</a></td>
+          </tr>
+          <tr>
+            <td>Mohit Rao</td>
+            <td>CS104</td>
+            <td>Data Science</td>
+            <td><a href="#" class="portfolio-link">View Portfolio</a></td>
+          </tr>
+          <tr>
+            <td>Neha Singh</td>
+            <td>CS105</td>
+            <td>Cyber Security</td>
+            <td><a href="#" class="portfolio-link">View Portfolio</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    
+  </body>
+</html>

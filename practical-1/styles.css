@@ -1,0 +1,40 @@
+/* Task 1: Style an HTML page using CSS */
+
+/* 2. CSS rule for body element - background color */
+body {
+  background-color: #e0e0e2;
+}
+
+/* 3. CSS rule for h1 element - text color */
+h1 {
+  color: #721817;
+}
+
+/* 4. CSS rule for h2 element - text color */
+h2 {
+  color: #721817;
+}
+
+/* 5. CSS rule for center-text class - text alignment */
+.center-text {
+  text-align: center;
+}
+
+/* 6. CSS rule for logo id - margins and display */
+#logo {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+/* 7. CSS rule for span elements inside h2 elements - descendant selector */
+h2 span {
+  color: #fa9f42;
+  font-size: 0.75em;
+}
+
+/* 8. CSS rule for copyright id - padding and font size */
+#copyright {
+  padding-top: 12px;
+  font-size: 0.75em;
+}

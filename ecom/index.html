@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Shopping Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Awesome Shop</h1>
+    </header>
+
+    <main class="container">
+      <section id="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <h3>Stylish T-Shirt</h3>
+            <p class="price">$19.99</p>
+            <button
+              class="add-to-cart-btn"
+              data-name="Stylish T-Shirt"
+              data-price="19.99"
+            >
+              Add to Cart
+            </button>
+          </article>
+
+          <article class="product-card">
+            <h3>Classic Jeans</h3>
+            <p class="price">$49.50</p>
+            <button
+              class="add-to-cart-btn"
+              data-name="Classic Jeans"
+              data-price="49.50"
+            >
+              Add to Cart
+            </button>
+          </article>
+
+          <article class="product-card">
+            <h3>Running Shoes</h3>
+            <p class="price">$85.00</p>
+            <button
+              class="add-to-cart-btn"
+              data-name="Running Shoes"
+              data-price="85.00"
+            >
+              Add to Cart
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section id="cart">
+        <h2>Shopping Cart</h2>
+        <ul id="cart-items">
+          <!-- Cart items will be added here by JavaScript -->
+        </ul>
+        <p id="cart-total">Total: $0.00</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2023 My Awesome Shop</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

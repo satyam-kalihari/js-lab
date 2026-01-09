@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Enter a value</h2>
+
+    x:<input type="number" id="x" /><br />
+    y:<input type="number" id="y" /><br />
+    z:<input type="number" id="z" /><br />
+
+    <button onclick="{calculate()}">Calculate</button>
+
+    <p id="result"></p>
+
+    <script>
+      function calculate() {
+        var x = parseFloat(document.getElementById("x").value);
+        let y = parseFloat(document.getElementById("y").value);
+        const z = parseFloat(document.getElementById("z").value);
+
+        x = y + 10;
+        y = y + 20;
+        // z = z + 30;
+
+        document.getElementById("result").innerHTML =
+          "x: " + x + "<br>y: " + y + "<br>z: " + z;
+      }
+    </script>
+  </body>
+</html>
+<!-- online shopping website  with using html, css and html5 tags and calculate the bill  -->

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let text = "apple,banana,orange";
+      let fruits = text.split(","); // split by comma
+      document.write(fruits); // apple,banana,orange
+      document.write("<br>");
+      document.write(fruits[0]); // apple
+      document.write("<br>");
+      document.write(fruits[1]); // banana
+
+      document.write("<br>");
+
+      let sentence = "I love JavaScript";
+      let words = sentence.split(" "); // split by space
+      document.write(words); // I,love,JavaScript
+      document.write("<br>");
+      document.write(words[2]); // JavaScript
+
+      //Split into Characters
+      let word = "HELLO";
+      let chars = word.split(""); // empty string = every character
+      document.write(chars); // H,E,L,L,O
+    </script>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Operations: Min & Max</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Array Operations: Finding Min & Max Values</h1>
+        <p class="description">This application demonstrates JavaScript array methods and operations. Add numbers to the array and use the buttons to manipulate it.</p>
+        
+        <div class="input-section">
+            <input type="number" id="numberInput" placeholder="Enter a number">
+            <button id="addNumber">Add Number</button>
+            <button id="generateRandom">Add Random</button>
+        </div>
+        
+        <h2>Current Array</h2>
+        <div class="array-container" id="arrayContainer">
+            <p id="emptyMessage" style="color: #7f8c8d; width: 100%; text-align: center;">Array is empty. Add some numbers!</p>
+        </div>
+        
+        <div class="button-group">
+            <button id="findMinMax">Find Min & Max</button>
+            <button id="resetArray">Reset Array</button>
+        </div>
+        
+        <div class="result" id="resultSection">
+            <h3>Result</h3>
+            <div class="result-content">
+                <div class="min-value" id="minValue">Min: -</div>
+                <div class="max-value" id="maxValue">Max: -</div>
+            </div>
+        </div>
+        
+        <div class="methods-section">
+            <h2>Array Methods Demonstration</h2>
+            
+            <div class="method">
+                <div class="method-title">
+                    <span>push() & pop()</span>
+                </div>
+                <p class="method-desc">Adds elements to the end of an array, and removes the last element.</p>
+                <div class="code">
+                    // Push: Add to end<br>
+                    numbers.push(10);<br><br>
+                    
+                    // Pop: Remove from end<br>
+                    numbers.pop();
+                </div>
+                <div class="button-group">
+                    <button id="pushDemo">Push Random Number</button>
+                    <button id="popDemo">Pop Last Element</button>
+                </div>
+            </div>
+            
+            <div class="method">
+                <div class="method-title">
+                    <span>shift() & unshift()</span>
+                </div>
+                <p class="method-desc">Removes the first element, and adds elements to the beginning of an array.</p>
+                <div class="code">
+                    // Unshift: Add to beginning<br>
+                    numbers.unshift(5);<br><br>
+                    
+                    // Shift: Remove from beginning<br>
+                    numbers.shift();
+                </div>
+                <div class="button-group">
+                    <button id="unshiftDemo">Unshift Random Number</button>
+                    <button id="shiftDemo">Shift First Element</button>
+                </div>
+            </div>
+            
+            <div class="method">
+                <div class="method-title">
+                    <span>splice() & slice()</span>
+                </div>
+                <p class="method-desc">Adds/removes elements at specific positions, and extracts a section of an array.</p>
+                <div class="code">
+                    // Splice: Add/remove elements<br>
+                    numbers.splice(2, 1, 99); // At index 2, remove 1 element, add 99<br><br>
+                    
+                    // Slice: Extract elements<br>
+                    const partial = numbers.slice(1, 4); // Elements from index 1 to 3
+                </div>
+                <div class="button-group">
+                    <button id="spliceDemo">Splice (Add at Index 2)</button>
+                    <button id="sliceDemo">Slice (Index 1 to 3)</button>
+                </div>
+            </div>
+            
+            <div class="method">
+                <div class="method-title">
+                    <span>map() & filter()</span>
+                </div>
+                <p class="method-desc">Creates a new array by transforming each element, and filters elements based on a condition.</p>
+                <div class="code">
+                    // Map: Transform each element<br>
+                    const doubled = numbers.map(num => num * 2);<br><br>
+                    
+                    // Filter: Select elements that meet condition<br>
+                    const evens = numbers.filter(num => num % 2 === 0);
+                </div>
+                <div class="button-group">
+                    <button id="mapDemo">Map (Double Values)</button>
+                    <button id="filterDemo">Filter (Even Numbers)</button>
+                </div>
+            </div>
+            
+            <div class="method">
+                <div class="method-title">
+                    <span>reduce() & forEach()</span>
+                </div>
+                <p class="method-desc">Reduces an array to a single value, and executes a function for each element.</p>
+                <div class="code">
+                    // Reduce: Accumulate values<br>
+                    const sum = numbers.reduce((acc, num) => acc + num, 0);<br><br>
+                    
+                    // ForEach: Execute for each element<br>
+                    numbers.forEach(num => console.log(num));
+                </div>
+                <div class="button-group">
+                    <button id="reduceDemo">Reduce (Calculate Sum)</button>
+                    <button id="forEachDemo">ForEach (Log to Console)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Array Operations: Finding Min & Max Values | Demonstrating JavaScript Arrays and Methods</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

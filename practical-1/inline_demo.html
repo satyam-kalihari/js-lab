@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button onclick="alert('Hello World!')">Say hello!!!</button>
+  </body>
+</html>
+
+<!-- onkeyup="filterTable()" -->
+<!-- <script>
+      function filterTable() {
+        const input = document.getElementById("searchInput");
+        const filter = input.value.toUpperCase();
+        const table = document.getElementById("studentTable");
+        const tr = table.getElementsByTagName("tr");
+
+        // Loop through all table rows, and hide those who don't match the search query
+        for (let i = 1; i < tr.length; i++) {
+          // Start from 1 to skip the header row
+          let tdName = tr[i].getElementsByTagName("td")[0]; // Name column
+          let tdDept = tr[i].getElementsByTagName("td")[2]; // Department column
+          if (tdName || tdDept) {
+            const textValueName = tdName
+              ? tdName.textContent || tdName.innerText
+              : "";
+            const textValueDept = tdDept
+              ? tdDept.textContent || tdDept.innerText
+              : "";
+
+            if (
+              textValueName.toUpperCase().indexOf(filter) > -1 ||
+              textValueDept.toUpperCase().indexOf(filter) > -1
+            ) {
+              tr[i].style.display = "";
+            } else {
+              tr[i].style.display = "none";
+            }
+          }
+        }
+      }
+    </script> -->
+
+    <!-- <script>
+      // No more alert() here!
+
+      document
+        .getElementById("downloadCsvBtn")
+        .addEventListener("click", function () {
+          // A more realistic "download" action, by creating a dummy CSV link
+          const csvContent =
+            "Name,Roll Number,Department\nRiya Sharma,CS101,Computer Science\nArjun Mehta,CS102,Information Technology"; // Example data
+          const blob = new Blob([csvContent], {
+            type: "text/csv;charset=utf-8;",
+          });
+          const link = document.createElement("a");
+          if (link.download !== undefined) {
+            // Feature detection
+            const url = URL.createObjectURL(blob);
+            link.setAttribute("href", url);
+            link.setAttribute("download", "students.csv");
+            link.style.visibility = "hidden";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            alert("Student CSV downloaded successfully!");
+          } else {
+            alert(
+              "Your browser does not support downloading files this way. Please copy the data."
+            );
+          }
+        });
+    </script> -->

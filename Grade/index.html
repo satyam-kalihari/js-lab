@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Grading System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Student Grading System</h1>
+        <p>Enter marks for each subject to calculate the grade</p>
+      </div>
+
+      <div class="content">
+        <div class="input-group">
+          <label>Enter Marks (out of 100):</label>
+
+          <div class="input-row">
+            <span class="subject-name">Subject 1:</span>
+            <input type="number" id="subject1" min="0" max="100" value="85" />
+          </div>
+
+          <div class="input-row">
+            <span class="subject-name">Subject 2:</span>
+            <input type="number" id="subject2" min="0" max="100" value="60" />
+          </div>
+
+          <div class="input-row">
+            <span class="subject-name">Subject 3:</span>
+            <input type="number" id="subject3" min="0" max="100" value="75" />
+          </div>
+
+          <div class="input-row">
+            <span class="subject-name">Subject 4:</span>
+            <input type="number" id="subject4" min="0" max="100" value="70" />
+          </div>
+
+          <div class="input-row">
+            <span class="subject-name">Subject 5:</span>
+            <input type="number" id="subject5" min="0" max="100" value="90" />
+          </div>
+        </div>
+
+        <button onclick="calculateGrade()">Calculate Grade</button>
+
+        <div class="result">
+          <h2>Result</h2>
+
+          <div class="result-details">
+            <div class="result-item">
+              <div>Total Marks</div>
+              <div class="result-value" id="total-marks">380/500</div>
+            </div>
+
+            <div class="result-item">
+              <div>Percentage</div>
+              <div class="result-value" id="percentage">76.00%</div>
+            </div>
+          </div>
+
+          <div class="grade-display" id="grade">B</div>
+        </div>
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

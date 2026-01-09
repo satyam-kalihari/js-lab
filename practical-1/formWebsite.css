@@ -1,0 +1,145 @@
+/* 
+  CSS Custom Variables (Variables) for easy theme management.
+  You can change a color here, and it will update everywhere it's used.
+*/
+:root {
+  --primary-color: #4caf50;
+  --primary-color-dark: #388e3c;
+  --secondary-color: #007bff; /* A nice blue for accents */
+  --background-color: #f8f9fa; /* A slightly cooler background */
+  --form-background: #ffffff;
+  --text-color: #212529;
+  --text-color-light: #6c757d; /* For hints or secondary text */
+  --border-color: #ced4da;
+  --border-radius: 5px; /* Slightly larger radius */
+  --box-shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --focus-shadow-color: rgba(76, 175, 80, 0.25);
+  --row-hover-color: #f1f1f1; /* Color for table row hover */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: var(--background-color);
+  padding: 20px;
+  color: var(--text-color);
+}
+
+/* A container to center the form on the page */
+.main-cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* A generic header style, consider using a class for more specific targeting */
+header {
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: xx-large;
+  color: var(--primary-color-dark);
+  margin-bottom: 1rem;
+}
+
+/* Style for labels to improve accessibility and structure */
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-color-light); /* Softer color for labels */
+}
+
+form {
+  /* Give the form a card-like appearance */
+  background-color: var(--form-background);
+  padding: 2em;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow-light);
+  border: 1px solid #e9ecef;
+  max-width: 600px; /* Control the maximum width of the form */
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* Clean up table borders */
+}
+
+td {
+  padding: 12px 10px; /* Add a bit more vertical padding */
+  vertical-align: middle;
+}
+
+/* Improve hover feedback on form rows */
+tr:hover {
+  background-color: var(--row-hover-color);
+}
+
+/* Modern styling for form controls */
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%; /* Make inputs responsive */
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* Highlight effect on focus */
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px var(--focus-shadow-color);
+}
+
+input[placeholder="Day"],
+input[placeholder="Month"],
+input[placeholder="Year"] {
+  width: 80px; /* Give a bit more space for date fields */
+}
+
+button {
+  padding: 8px 16px;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: var(--border-radius);
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease; /* Smooth hover transition */
+}
+
+button:hover {
+  background-color: var(--primary-color-dark);
+}
+
+button:active {
+  /* Add a subtle press-down effect */
+  transform: translateY(1px);
+}
+
+/* Media query for better responsiveness on small screens */
+@media (max-width: 480px) {
+  form {
+    padding: 1.5em;
+  }
+}
